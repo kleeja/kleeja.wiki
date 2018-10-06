@@ -1,1 +1,0 @@
-[دلتا صدا](http://deltaseda.ir)
