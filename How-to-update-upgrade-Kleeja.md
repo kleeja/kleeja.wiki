@@ -1,10 +1,15 @@
 ## Download Latest Version of Kleeja
-Download latest version Kleeja from here:
 
-https://github.com/awssat/kleeja/releases
+## Kleeja 3.1.0 and later 
+From version 3.1, You can update Kleeja from the admin panel, `check for updates` page. follow the step from there and don't forget to take a backup before updating.
 
 
-## Upload Kleeja files to your website
+
+## Upload Kleeja files to your website (Manually)
+
+Download latest version Kleeja from releases page: https://github.com/kleeja-offical/kleeja/releases
+
+
 After downloading Kleeja, you will have an archive zip file, after extracting it, you will have a folder titled "kleeja"
 
 
