@@ -1,6 +1,6 @@
 ## Download Latest Version of Kleeja
 
-## Kleeja 3.1.0 and later 
+## Auto-update (Kleeja 3.1.0 and later)
 From version 3.1, You can update Kleeja from the admin panel, `check for updates` page. follow the step from there and don't forget to take a backup before updating.
 
 
