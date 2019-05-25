@@ -1,7 +1,7 @@
 ## Download Kleeja
 Download latest version Kleeja from here:
 
-https://github.com/awssat/kleeja/releases
+https://github.com/kleeja-offical/kleeja/releases
 
 ## Upload Kleeja files to your website
 After downloading Kleeja, you will have an archive zip file, after extracting it, you will have a folder titled "kleeja"
