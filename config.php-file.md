@@ -29,7 +29,7 @@ How to use: copy the wanted code and paste it and the end of config.php file.
 
 | Code | Description |
 | --- | --- |
-| `defined('MAKE_DOPHP_301_HEADER', true)` | use header 301 redirection to download files directly. (helps with performance) |
+| `defined('MAKE_DOPHP_301_HEADER', true);` | use header 301 redirection to download files directly. (helps with performance) |
 | `define('DEV_STAGE', true);` | Enable development mode (for developers) |
 | `define('STOP_PLUGINS', true);` | Disable plugins system, so you can delete corrupted plugins or disable them.|
 | `define('STOP_CAPTCHA', true);` | Disable CAPTCHA system if you are having issues. |
