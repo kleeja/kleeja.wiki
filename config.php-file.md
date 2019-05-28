@@ -40,3 +40,4 @@ How to use: copy the wanted code and paste it and the end of config.php file.
 | `define('STOP_CSRF', true);` | It will add another security layer to the Kleeja control panel. | 
 | `define('ACP_IMAGES_PER_PAGE', 20);` | Number of images per page in Kleeja control panel. |
 | `define('ACP_FILES_PER_PAGE', 20);` | Number of files per page in Kleeja control panel. |  
+| `define('HAS_SUEXEC', true);` | solution for hosts running under suexec. |  
