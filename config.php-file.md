@@ -18,6 +18,8 @@ $dbname            = 'kleeja'; // database name
 $dbprefix        = 'klj_'; // prefix for table names
 ```
 
+From Kleeja 3.1.0 you can use `$dbtype = 'sqlite';` to use SQLite database driver instead of MySQL.
+
 
 
 ### Advanced Options
